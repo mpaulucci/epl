@@ -1,0 +1,6 @@
+/* Source for assets/tailwind.css. Rebuild after changing Tailwind classes in the HTML:
+   npx tailwindcss@3.4.17 -i assets/tailwind.src.css -o assets/tailwind.css --minify
+   Link the output after site.css, so utilities such as "hidden" override it. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
